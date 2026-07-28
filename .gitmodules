@@ -1,0 +1,6 @@
+[submodule "shared-memory"]
+	path = shared-memory
+	url = ../thicket-memory.git
+[submodule "api"]
+	path = api
+	url = ../thicket-api.git
